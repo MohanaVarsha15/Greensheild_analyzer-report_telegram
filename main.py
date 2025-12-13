@@ -11,7 +11,7 @@ from telegram_bot import send_telegram_message
 # 2. DEFINE CONFIGURATION VARIABLES HERE
 TELEGRAM_BOT_TOKEN = "8583775898:AAEvySy9ilX2DrSdrx4xAcV8BdLZzEvsrcE" 
 TELEGRAM_CHAT_ID = "7984936328" 
-GEMINI_API_KEY = "AIzaSyB9-HDaaySPPMo_qaaJ6vKGLLdjpMBPGHA" 
+GEMINI_API_KEY = "**************" 
 
 # 3. DEFINE THE MAIN ASYNC FUNCTION FIRST
 async def main_workflow():
